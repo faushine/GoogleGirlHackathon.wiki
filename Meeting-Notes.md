@@ -24,17 +24,17 @@ idea5：人数 时间 空间 传染病模型 模拟病毒传播可视化 帮助�
 
 ### Reference
 
-https://github.com/UCSD-AI4H/COVID-CT
+[COVID-CT-Dataset: A CT Scan Dataset about COVID-19](https://github.com/UCSD-AI4H/COVID-CT)
 
-http://url.cn/5ArScqy
+[疫情的流图](http://url.cn/5ArScqy)
 
-https://github.com/ieee8023/covid-chestxray-dataset
+[COVID-19 cases with chest X-ray or CT images](https://github.com/ieee8023/covid-chestxray-dataset)
 
-https://github.com/YiranJing/Coronavirus-Epidemic-2019-nCov
+[新型冠状病毒武汉肺炎统计模型预测](https://github.com/YiranJing/Coronavirus-Epidemic-2019-nCov)
 
-http://epidemicforecasting.org/
+[Epidemic Forecasting](http://epidemicforecasting.org/)
 
-https://www.coronatracker.com/analytics/
+[COVID-19 Overview](https://www.coronatracker.com/analytics/)
 
 ### Golas
 
