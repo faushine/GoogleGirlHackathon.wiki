@@ -36,6 +36,8 @@ idea5：人数 时间 空间 传染病模型 模拟病毒传播可视化 帮助�
 
 [COVID-19 Overview](https://www.coronatracker.com/analytics/)
 
+[新型冠状病毒（hCoV-19）的基因组流行病学](https://nextstrain.org/ncov/global/zh)
+
 ### Golas
 
 1. 调研idea1，找一些扩展功能增加创新性
